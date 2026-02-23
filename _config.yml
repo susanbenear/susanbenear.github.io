@@ -79,19 +79,20 @@ author:
       url: "mailto:susanbenear@gmail.com"
     - label: "CV"      
       icon: "fa fa-file-text"
-      url: "https://docs.google.com/document/d/1sTGvybid0eCLC-yas2zQ4gLxzsd-ph9XfEhSchQzolg/edit?usp=sharing"
+      url: "https://docs.google.com/document/d/1sTGvybid0eCLC-yas2zQ4gLxzsd-ph9XfEhSchQzolg/"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/susan-benear-phd-748697251/"      
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/susanbenear/"
-      #- label: "Bluesky"
+    - label: "Scholar"
+      icon: "fab fa-fw fa-graduation-cap"
+      url: "https://scholar.google.com/citations?user=5rJPa-EAAAAJ" 
+    #- label: "Bluesky"
     #  icon: "fab fa-fw fa-bluesky"
     #  url: "https://bsky.app/profile/susanbenear.bsky.social"
-    # - label: "Twitter"
-    #   icon: "fab fa-fw fa-twitter-square"
-    #   # url: "https://twitter.com/"
+
 
 
 
