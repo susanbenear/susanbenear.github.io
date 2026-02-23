@@ -9,7 +9,7 @@ author_profile: true
 
 **2026**
 
-Cohen, A.O.\*, **Benear, S.L.\*,** Phaneuf-Hadd, C.V., Davachi, L., & Hartley, C.A. (in press). Neural representations of reward-related memories shift across development. *Journal of Neuroscience*. <a href="https://osf.io/preprints/psyarxiv/h53qa">Pre-print.</a> 
+Cohen, A.O.\*, **Benear, S.L.\*,** Phaneuf-Hadd, C.V., Davachi, L., & Hartley, C.A. (2026). Neural representations of reward-related memories shift across development. *Journal of Neuroscience*. <a href="https://doi.org/10.1523/JNEUROSCI.1325-25.2026">Publication.</a> 
 
 **2025**
 
