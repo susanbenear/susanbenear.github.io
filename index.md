@@ -5,8 +5,6 @@ author_profile: true
 ---
 **Hi! I'm Susan.**
 
-I'm a cognitive neuroscientist and postdoctoral researcher at New York University. My work focuses on the development of learning and memory processes across childhood and adolescence, which I examine using behavioral and neuroimaging techniques, as well as computational modeling. 
+I'm a developmental cognitive neuroscientist by training and am currently a Staff Scientist on the Behavioral Insights Team at <a href="https://www.geisinger.edu/gchs/research/about-gchs-research/departments-centers/bioethics-decision-sciences">Geisinger Health</a>. Our work focuses on "nudging" patients toward health-promoting behaviors, such as getting a flu shot or attending an appointment with their PCP. We conduct pragmatic randomized controlled trials to see which nudges are most effective, and those that win out are often implemented as standard practice at Geisinger.
 
-Although I'm an academic, I am eager to apply my highly-transferrable research expertise to an industry setting. In my work, I design rigorous experimental paradigms and build end-to-end analytical pipelines to study complex human behavior, combining creative task design with advanced statistical modeling. I enjoy working across the full stack — from instrumenting and refining tasks on the front end to wrangling, analyzing, and visualizing high-dimensional data on the back end — and I’m especially motivated by turning messy, real-world data into clear, actionable insights.
-
-I am currently seeking a remote data scientist or research analyst position - please reach out to me on LinkedIn or via email.
+My PhD and postdoctoral work focused on understanding learning and memory processes across development, which you can read more about under the "Projects" tab above, or on my Google Scholar page.
